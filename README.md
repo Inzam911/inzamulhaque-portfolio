@@ -7,8 +7,9 @@ Live: https://inzamulhaque.com/ · Backup: https://inzam911.github.io/inzamulhaq
 ## About
 
 Inzamul Haqué is an Arabic language teacher and the founder/director of
-**Muskan Arabic Academy (মুসকান এরাবিক একাডেমি)**, an online Arabic-language
-education institution from Bangladesh founded in 2024. He also works at
+**Muskan Arabic Academy (মুসকান এরাবিক একাডেমি)**, an Arabic-language
+education institution founded in 2024, teaching offline in Uttara, Dhaka
+(Dobadia Bazar, Dakshinkhan) and online worldwide. He also works at
 Rahmaniya Institute Gazipur and designs graphics and portfolios.
 
 ## Official links
