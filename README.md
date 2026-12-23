@@ -17,7 +17,6 @@ Rahmaniya Institute Gazipur and designs graphics and portfolios.
 - Muskan Arabic Academy: https://muskanarabic.com/
 - Qur'an learning platform: https://quran.muskanarabic.com/
 - Mubeen app pre-booking: https://mubeen.muskanarabic.com/
-- HIKAYORA (Arabic writing tool): https://hikayora.muskanarabic.com/
 - Facebook: https://facebook.com/inzam911
 - YouTube: https://youtube.com/@muskanarabicacademy25
 - Telegram: https://t.me/muskanarabic
